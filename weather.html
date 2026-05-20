@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1080, initial-scale=1.0">
+  <title>Canton Weather</title>
+  <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    :root {
+      --navy:   #1A3A5C;
+      --navy-dark: #0D2340;
+      --red:    #C0392B;
+      --white:  #FFFFFF;
+      --light:  #F0F4F8;
+    }
+
+    html, body {
+      width: 1080px;
+      min-height: 1248px;
+      background: var(--navy);
+      font-family: 'Open Sans', sans-serif;
+      overflow-x: hidden;
+    }
+
+    /* ── Top red accent bar ─────────────────────────────── */
+    .top-bar {
+      width: 100%;
+      height: 10px;
+      background: var(--red);
+    }
+
+    /* ── White header ────────────────────────────────────── */
+    .header {
+      background: var(--white);
+      padding: 22px 40px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      border-bottom: 4px solid var(--red);
+    }
+
+    .brand-left {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .brand-name {
+      font-family: 'Oswald', sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      color: var(--navy);
+      line-height: 1;
+      letter-spacing: 1px;
+    }
+
+    .brand-name span {
+      color: var(--red);
+    }
+
+    .brand-url {
+      font-size: 13px;
+      color: #888;
+      margin-top: 4px;
+      letter-spacing: 0.5px;
+    }
+
+    .header-right {
+      font-family: 'Oswald', sans-serif;
+      font-size: 22px;
+      font-weight: 600;
+      color: var(--navy);
+      text-align: right;
+      letter-spacing: 1px;
+    }
+
+    .header-right span {
+      display: block;
+      font-size: 14px;
+      font-weight: 400;
+      color: #888;
+      font-family: 'Open Sans', sans-serif;
+      letter-spacing: 0.3px;
+    }
+
+    /* ── Section label ───────────────────────────────────── */
+    .section-label {
+      padding: 28px 40px 16px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .section-label h2 {
+      font-family: 'Oswald', sans-serif;
+      font-size: 28px;
+      font-weight: 600;
+      color: var(--white);
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    .section-label .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--red);
+    }
+
+    /* ── Widget container ─────────────────────────────────── */
+    .widget-wrap {
+      padding: 0 40px 32px;
+      display: flex;
+      justify-content: center;
+    }
+
+    .widget-card {
+      background: var(--white);
+      border-radius: 20px;
+      overflow: hidden;
+      width: 1000px;
+      box-shadow: 0 8px 40px rgba(0,0,0,0.35);
+      border-top: 5px solid var(--red);
+    }
+
+    .widget-card iframe {
+      display: block;
+      width: 1000px;
+      height: 740px;
+      border: none;
+      background: white;
+    }
+
+    /* ── Footer ──────────────────────────────────────────── */
+    .footer {
+      background: var(--navy-dark);
+      border-top: 4px solid var(--red);
+      padding: 18px 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 20px;
+    }
+
+    .footer p {
+      font-family: 'Open Sans', sans-serif;
+      font-size: 15px;
+      color: rgba(255,255,255,0.7);
+      letter-spacing: 0.5px;
+    }
+
+    .footer .sep {
+      color: var(--red);
+      font-size: 18px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="top-bar"></div>
+
+  <div class="header">
+    <div class="brand-left">
+      <div class="brand-name">CANTON <span>SHOPPING GUIDE</span></div>
+      <div class="brand-url">CantonShoppingGuide.com</div>
+    </div>
+    <div class="header-right">
+      CANTON WEATHER
+      <span>Van Zandt County, Texas</span>
+    </div>
+  </div>
+
+  <div class="section-label">
+    <div class="dot"></div>
+    <h2>Live Weather Forecast</h2>
+    <div class="dot"></div>
+  </div>
+
+  <div class="widget-wrap">
+    <div class="widget-card">
+      <iframe
+        src="https://cdnres.willyweather.com/widget/loadView.html?id=159768"
+        width="1000"
+        height="740"
+        frameborder="0"
+        scrolling="no">
+      </iframe>
+    </div>
+  </div>
+
+  <div class="footer">
+    <p>First Monday Trade Days</p>
+    <span class="sep">•</span>
+    <p>Canton, Texas</p>
+    <span class="sep">•</span>
+    <p>www.CantonShoppingGuide.com</p>
+  </div>
+
+</body>
+</html>
